@@ -1,25 +1,25 @@
 {
   "source": "Yahoo Finance adjusted close (dividends reinvested)",
-  "updated": "2026-12-22T03:24:12.195Z",
+  "updated": "2026-12-23T02:39:54.585Z",
   "funds": {
     "VTI": {
-      "threeYearCagr": 0.16617142746312163,
-      "fiveYearCagr": 0.10388330657886913,
+      "threeYearCagr": 0.16617145345560846,
+      "fiveYearCagr": 0.10388332183654869,
       "navDate": "2026-12-21"
     },
     "VOO": {
-      "threeYearCagr": 0.1712762248085875,
-      "fiveYearCagr": 0.1111187292647533,
+      "threeYearCagr": 0.17127628174680543,
+      "fiveYearCagr": 0.11111871218622049,
       "navDate": "2026-12-21"
     },
     "VXUS": {
       "threeYearCagr": 0.14164472997897493,
-      "fiveYearCagr": 0.0782155868563672,
+      "fiveYearCagr": 0.07821557140674162,
       "navDate": "2026-12-21"
     },
     "BND": {
-      "threeYearCagr": 0.025403428041797405,
-      "fiveYearCagr": -0.0027195064837455263,
+      "threeYearCagr": 0.025403467798069457,
+      "fiveYearCagr": -0.00271952771040862,
       "navDate": "2026-12-21"
     },
     "VO": {
@@ -33,13 +33,13 @@
       "navDate": "2026-12-21"
     },
     "SCHD": {
-      "threeYearCagr": 0.14837232817736612,
-      "fiveYearCagr": 0.09268493179185788,
+      "threeYearCagr": 0.14837236051741298,
+      "fiveYearCagr": 0.09268495078211059,
       "navDate": "2026-12-21"
     },
     "QQQ": {
       "threeYearCagr": 0.19127901294114769,
-      "fiveYearCagr": 0.1242023941122945,
+      "fiveYearCagr": 0.12420243045806267,
       "navDate": "2026-12-21"
     },
     "VNQ": {
@@ -49,7 +49,7 @@
     },
     "VWO": {
       "threeYearCagr": 0.11746302153866539,
-      "fiveYearCagr": 0.04570593214465868,
+      "fiveYearCagr": 0.04570596984608022,
       "navDate": "2026-12-21"
     }
   }
