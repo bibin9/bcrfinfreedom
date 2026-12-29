@@ -1,56 +1,56 @@
 {
   "source": "Yahoo Finance adjusted close (dividends reinvested)",
-  "updated": "2026-12-26T02:28:28.018Z",
+  "updated": "2026-12-29T04:17:58.904Z",
   "funds": {
     "VTI": {
-      "threeYearCagr": 0.16950492178160625,
-      "fiveYearCagr": 0.10258810162386789,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.16626495785082818,
+      "fiveYearCagr": 0.09972750607566083,
+      "navDate": "2026-12-28"
     },
     "VOO": {
-      "threeYearCagr": 0.17509581176393896,
-      "fiveYearCagr": 0.11020698026343867,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.1718549903743154,
+      "fiveYearCagr": 0.10675838227111245,
+      "navDate": "2026-12-28"
     },
     "VXUS": {
-      "threeYearCagr": 0.14595718325500018,
-      "fiveYearCagr": 0.07760463586684074,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.13969410964669127,
+      "fiveYearCagr": 0.07520885291876955,
+      "navDate": "2026-12-28"
     },
     "BND": {
-      "threeYearCagr": 0.02582510790511061,
-      "fiveYearCagr": -0.0025144065137746585,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.024007654305026715,
+      "fiveYearCagr": -0.002669517820410361,
+      "navDate": "2026-12-28"
     },
     "VO": {
-      "threeYearCagr": 0.1363304100849061,
-      "fiveYearCagr": 0.06864539904004685,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.13201493144489818,
+      "fiveYearCagr": 0.0661469551597682,
+      "navDate": "2026-12-28"
     },
     "VB": {
-      "threeYearCagr": 0.11684140299155032,
-      "fiveYearCagr": 0.06549608338873969,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.11274270844883416,
+      "fiveYearCagr": 0.06321480772752497,
+      "navDate": "2026-12-28"
     },
     "SCHD": {
-      "threeYearCagr": 0.15304261552447618,
-      "fiveYearCagr": 0.09421902017149009,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.15188119322247062,
+      "fiveYearCagr": 0.0919082337017394,
+      "navDate": "2026-12-28"
     },
     "QQQ": {
-      "threeYearCagr": 0.19235166618975552,
-      "fiveYearCagr": 0.12074045654473609,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.1880498036571494,
+      "fiveYearCagr": 0.11739693191182687,
+      "navDate": "2026-12-28"
     },
     "VNQ": {
-      "threeYearCagr": 0.07794463440049149,
-      "fiveYearCagr": 0.01199065083894002,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.07117476901683495,
+      "fiveYearCagr": 0.00792995405499064,
+      "navDate": "2026-12-28"
     },
     "VWO": {
-      "threeYearCagr": 0.11600186438417648,
-      "fiveYearCagr": 0.041771305537140924,
-      "navDate": "2026-12-24"
+      "threeYearCagr": 0.10771558087481758,
+      "fiveYearCagr": 0.040899790635574806,
+      "navDate": "2026-12-28"
     }
   }
 }
